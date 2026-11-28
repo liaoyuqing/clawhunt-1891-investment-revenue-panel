@@ -11,8 +11,8 @@ dist/assets/tdesign-Dpt4oZjn.css  516.70 kB │ gzip: 53.28 kB
 dist/assets/tdesign-B04uB8Gq.js     0.03 kB │ gzip:  0.05 kB
 dist/assets/index-BfsVjSoF.js      14.64 kB │ gzip:  5.23 kB
 dist/assets/react-D-SKfKga.js     179.83 kB │ gzip: 59.28 kB
-✓ built in 29.37s
+✓ built in 29.04s
 
 
 
-EXIT=0  DURATION=31.9s
+EXIT=0  DURATION=39.4s

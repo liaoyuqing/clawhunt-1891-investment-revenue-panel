@@ -3,7 +3,7 @@ $ npx vitest run --reporter=verbose
 
  RUN  v3.2.7 E:/AI接单/Clawhunt/delivery/work/1891/repo
 
- ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > 0 分输出 0.00 4ms
+ ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > 0 分输出 0.00 2ms
  ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > 1 分输出 0.01（补足两位小数） 0ms
  ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > 99 分输出 0.99 0ms
  ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > 100 分输出 1.00 0ms
@@ -15,7 +15,7 @@ $ npx vitest run --reporter=verbose
  ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > Number.MAX_SAFE_INTEGER 分输出 90,071,992,547,409.91（大数不丢精度） 0ms
  ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > -1 分输出 -0.01（小额负数不丢负号与分位） 0ms
  ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > 小数入参按「分」截断取整，不产生第三位小数 0ms
- ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > 输出永远满足「千分位 + 两位小数」的形状 1ms
+ ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > 输出永远满足「千分位 + 两位小数」的形状 0ms
  ✓ tests/money.spec.ts > groupThousands：纯字符串三位一段 > 三位以内原样返回 0ms
  ✓ tests/money.spec.ts > groupThousands：纯字符串三位一段 > 四位在第一位后插分隔符 0ms
  ✓ tests/money.spec.ts > groupThousands：纯字符串三位一段 > 七位分成三段 0ms
@@ -39,7 +39,7 @@ $ npx vitest run --reporter=verbose
  ✓ tests/trend.spec.ts > 趋势序列 > emptyMonths 汇总两条线的无样本月份且不重复 0ms
  ✓ tests/trend.spec.ts > 趋势序列 > seriesMax 忽略空值，取有样本点的最大值 0ms
  ✓ tests/trend.spec.ts > 趋势序列 > 悬停提示对无样本月份写「无样本」而不是百分比 0ms
- ✓ tests/trend.spec.ts > 趋势序列 > 连续有样本的月份只有一段，不产生多余断点 1ms
+ ✓ tests/trend.spec.ts > 趋势序列 > 连续有样本的月份只有一段，不产生多余断点 0ms
  ✓ tests/kpi.spec.tsx > 季度目标完成度 > 0% 时进度条宽度为 0，且不带超量标识 2ms
  ✓ tests/kpi.spec.tsx > 季度目标完成度 > 56.3% 时进度条按真实比例展开 0ms
  ✓ tests/kpi.spec.tsx > 季度目标完成度 > 100% 时恰好满格但不算超量 0ms
@@ -47,29 +47,29 @@ $ npx vitest run --reporter=verbose
  ✓ tests/kpi.spec.tsx > 季度目标完成度 > 目标为 0 时不给百分比，避免除零 0ms
  ✓ tests/kpi.spec.tsx > KpiCards > 渲染四张卡，签约额按千分位两位小数展示 57ms
  ✓ tests/kpi.spec.tsx > KpiCards > 签约数与平均签约周期按原值与一位小数展示 8ms
- ✓ tests/kpi.spec.tsx > KpiCards > 完成度卡的面积宽度与超量标识都来自 computeCompletion 11ms
- ✓ tests/monthly.spec.tsx > 月度柱状图与目标线 > 12 根柱子，数量与月份数一致 68ms
- ✓ tests/monthly.spec.tsx > 月度柱状图与目标线 > 每根柱子的顶边 y 等于把当月金额代入同一个 y 比例得到的值 16ms
- ✓ tests/monthly.spec.tsx > 月度柱状图与目标线 > 目标线两端 y 相等，且等于 y(目标金额) 13ms
- ✓ tests/monthly.spec.tsx > 月度柱状图与目标线 > 目标线只渲染一条，且与所有柱子同处一个 svg（最近公共祖先就是该 svg） 26ms
- ✓ tests/monthly.spec.tsx > 月度柱状图与目标线 > 目标值高于所有月金额时目标线仍在可视区内（y > 0） 10ms
- ✓ tests/monthly.spec.tsx > 月度柱状图与目标线 > 柱子高度按同一比例从基线算起，0 金额月高度为 0 11ms
- ✓ tests/monthly.spec.tsx > 月度柱状图与目标线 > 柱子上带有格式化后的金额文案，便于截图核对 9ms
- ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 四个区块都渲染：指标卡、漏斗、月度柱线、趋势 201ms
- ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 面板路由与数据口径写在根节点上 80ms
- ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 漏斗渲染六段，顺序与 FUNNEL_KEYS 一致 56ms
- ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 页面里出现的金额字符串全部是千分位两位小数（至少 3 处） 31ms
- ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 月度图与趋势图的月份数都等于 mock 月份数，且没有 NaN 属性 42ms
- ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 漏斗首阶段数量与 mock 一致，且条形宽度按首阶段为满格 27ms
- ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 趋势图例写明无样本月份，并给出断点说明 26ms
- ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 面板顶部的本季签约额与指标卡用的是同一个格式化结果 28ms
+ ✓ tests/kpi.spec.tsx > KpiCards > 完成度卡的面积宽度与超量标识都来自 computeCompletion 9ms
+ ✓ tests/monthly.spec.tsx > 月度柱状图与目标线 > 12 根柱子，数量与月份数一致 71ms
+ ✓ tests/monthly.spec.tsx > 月度柱状图与目标线 > 每根柱子的顶边 y 等于把当月金额代入同一个 y 比例得到的值 17ms
+ ✓ tests/monthly.spec.tsx > 月度柱状图与目标线 > 目标线两端 y 相等，且等于 y(目标金额) 17ms
+ ✓ tests/monthly.spec.tsx > 月度柱状图与目标线 > 目标线只渲染一条，且与所有柱子同处一个 svg（最近公共祖先就是该 svg） 24ms
+ ✓ tests/monthly.spec.tsx > 月度柱状图与目标线 > 目标值高于所有月金额时目标线仍在可视区内（y > 0） 11ms
+ ✓ tests/monthly.spec.tsx > 月度柱状图与目标线 > 柱子高度按同一比例从基线算起，0 金额月高度为 0 8ms
+ ✓ tests/monthly.spec.tsx > 月度柱状图与目标线 > 柱子上带有格式化后的金额文案，便于截图核对 8ms
+ ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 四个区块都渲染：指标卡、漏斗、月度柱线、趋势 145ms
+ ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 面板路由与数据口径写在根节点上 31ms
+ ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 漏斗渲染六段，顺序与 FUNNEL_KEYS 一致 34ms
+ ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 页面里出现的金额字符串全部是千分位两位小数（至少 3 处） 24ms
+ ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 月度图与趋势图的月份数都等于 mock 月份数，且没有 NaN 属性 36ms
+ ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 漏斗首阶段数量与 mock 一致，且条形宽度按首阶段为满格 25ms
+ ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 趋势图例写明无样本月份，并给出断点说明 23ms
+ ✓ tests/panel.spec.tsx > 招商与营收面板骨架 > 面板顶部的本季签约额与指标卡用的是同一个格式化结果 29ms
 
  Test Files  6 passed (6)
       Tests  60 passed (60)
-   Start at  21:48:53
-   Duration  8.51s (transform 712ms, setup 2.60s, collect 1.14s, tests 765ms, environment 7.71s, prepare 1.25s)
+   Start at  22:17:21
+   Duration  7.10s (transform 517ms, setup 2.52s, collect 896ms, tests 620ms, environment 7.09s, prepare 1.68s)
 
 
 
 
-EXIT=0  DURATION=12.2s
+EXIT=0  DURATION=10.5s

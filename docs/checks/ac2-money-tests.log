@@ -1,6 +1,6 @@
 # ac2-money-tests.log  (tests/money.spec.ts)
 # command: npx vitest run tests/money.spec.ts --reporter=verbose
-# generated: 2026-11-28T14:10:22.084Z
+# generated: 2026-11-28T14:20:42.729Z
  ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > 0 分输出 0.00 2ms
  ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > 1 分输出 0.01（补足两位小数） 0ms
  ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > 99 分输出 0.99 0ms
@@ -13,7 +13,7 @@
  ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > Number.MAX_SAFE_INTEGER 分输出 90,071,992,547,409.91（大数不丢精度） 0ms
  ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > -1 分输出 -0.01（小额负数不丢负号与分位） 0ms
  ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > 小数入参按「分」截断取整，不产生第三位小数 0ms
- ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > 输出永远满足「千分位 + 两位小数」的形状 1ms
+ ✓ tests/money.spec.ts > formatCents：整数分转带千分位的元 > 输出永远满足「千分位 + 两位小数」的形状 0ms
  ✓ tests/money.spec.ts > groupThousands：纯字符串三位一段 > 三位以内原样返回 0ms
  ✓ tests/money.spec.ts > groupThousands：纯字符串三位一段 > 四位在第一位后插分隔符 0ms
  ✓ tests/money.spec.ts > groupThousands：纯字符串三位一段 > 七位分成三段 0ms
