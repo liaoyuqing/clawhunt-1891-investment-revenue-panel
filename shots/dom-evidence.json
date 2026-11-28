@@ -1,0 +1,561 @@
+{
+  "panelRoute": "/dashboard/investment",
+  "viewport": {
+    "width": 1440,
+    "height": 1080
+  },
+  "deviceScaleFactor": 2,
+  "shots": [
+    {
+      "name": "overview",
+      "file": "docs/screenshots/overview.png",
+      "route": "/dashboard/investment",
+      "clip": null
+    },
+    {
+      "name": "ac1-kpi-money",
+      "file": "docs/screenshots/ac1-kpi-money.png",
+      "route": "/dashboard/investment",
+      "clip": {
+        "x": 142,
+        "y": 84,
+        "width": 1156,
+        "height": 170.1875
+      }
+    },
+    {
+      "name": "ac1-funnel-bars",
+      "file": "docs/screenshots/ac1-funnel-bars.png",
+      "route": "/dashboard/investment",
+      "clip": {
+        "x": 142,
+        "y": 254.1875,
+        "width": 1156,
+        "height": 381
+      }
+    },
+    {
+      "name": "ac3-monthly-target",
+      "file": "docs/screenshots/ac3-monthly-target.png",
+      "route": "/dashboard/investment",
+      "clip": {
+        "x": 142,
+        "y": 635.1875,
+        "width": 1156,
+        "height": 373
+      }
+    },
+    {
+      "name": "ac3-monthly-target-zoom",
+      "file": "docs/screenshots/ac3-monthly-target-zoom.png",
+      "route": "/dashboard/investment",
+      "clip": {
+        "x": 171,
+        "y": 719.1875,
+        "width": 760,
+        "height": 260
+      }
+    },
+    {
+      "name": "trend",
+      "file": "docs/screenshots/trend.png",
+      "route": "/dashboard/investment",
+      "clip": {
+        "x": 142,
+        "y": 1008.1875,
+        "width": 1156,
+        "height": 375
+      }
+    }
+  ],
+  "kpi": {
+    "headAmount": "本季签约额 1,234,567.89 元",
+    "cards": [
+      {
+        "testid": "kpi-signed-count",
+        "label": "签约数",
+        "value": "38",
+        "unit": "家",
+        "raw": "38"
+      },
+      {
+        "testid": "kpi-signed-amount",
+        "label": "签约额",
+        "value": "1,234,567.89",
+        "unit": "元",
+        "raw": ""
+      },
+      {
+        "testid": "kpi-avg-cycle",
+        "label": "平均签约周期",
+        "value": "26.4",
+        "unit": "天",
+        "raw": "26.4"
+      },
+      {
+        "testid": "kpi-completion",
+        "label": "季度目标完成度",
+        "value": "112.4%",
+        "unit": "",
+        "raw": ""
+      }
+    ],
+    "amountRows": [
+      {
+        "testid": "panel-head-amount",
+        "amountText": "1,234,567.89",
+        "rawCents": "123456789"
+      },
+      {
+        "testid": "kpi-signed-amount",
+        "amountText": "1,234,567.89",
+        "rawCents": "123456789"
+      },
+      {
+        "testid": "completion-target",
+        "amountText": "1,098,362.90",
+        "rawCents": "109836290"
+      },
+      {
+        "testid": "monthly-bar-2025-07",
+        "amountText": "72,000.00",
+        "rawCents": "7200000"
+      },
+      {
+        "testid": "monthly-bar-2025-08",
+        "amountText": "81,000.00",
+        "rawCents": "8100000"
+      },
+      {
+        "testid": "monthly-bar-2025-09",
+        "amountText": "66,000.00",
+        "rawCents": "6600000"
+      },
+      {
+        "testid": "monthly-bar-2025-10",
+        "amountText": "94,500.00",
+        "rawCents": "9450000"
+      },
+      {
+        "testid": "monthly-bar-2025-11",
+        "amountText": "0.00",
+        "rawCents": "0"
+      },
+      {
+        "testid": "monthly-bar-2025-12",
+        "amountText": "87,000.00",
+        "rawCents": "8700000"
+      },
+      {
+        "testid": "monthly-bar-2026-01",
+        "amountText": "102,000.00",
+        "rawCents": "10200000"
+      },
+      {
+        "testid": "monthly-bar-2026-02",
+        "amountText": "78,000.00",
+        "rawCents": "7800000"
+      },
+      {
+        "testid": "monthly-bar-2026-03",
+        "amountText": "93,000.00",
+        "rawCents": "9300000"
+      },
+      {
+        "testid": "monthly-bar-2026-04",
+        "amountText": "108,000.00",
+        "rawCents": "10800000"
+      },
+      {
+        "testid": "monthly-bar-2026-05",
+        "amountText": "84,000.00",
+        "rawCents": "8400000"
+      },
+      {
+        "testid": "monthly-bar-2026-06",
+        "amountText": "120,000.00",
+        "rawCents": "12000000"
+      }
+    ],
+    "consoleErrors": []
+  },
+  "funnel": {
+    "stageCount": 6,
+    "overallText": "整体转化率（末阶段 / 首阶段）：6.2%",
+    "rows": [
+      {
+        "stage": "lead",
+        "count": "500",
+        "rate": "none",
+        "label": "线索登记",
+        "countText": "500",
+        "rateText": "—",
+        "widthPct": "100"
+      },
+      {
+        "stage": "contact",
+        "count": "320",
+        "rate": "64",
+        "label": "初次联系",
+        "countText": "320",
+        "rateText": "64.0%",
+        "widthPct": "64"
+      },
+      {
+        "stage": "visit",
+        "count": "186",
+        "rate": "58.1",
+        "label": "到访接待",
+        "countText": "186",
+        "rateText": "58.1%",
+        "widthPct": "37.2"
+      },
+      {
+        "stage": "talk",
+        "count": "92",
+        "rate": "49.5",
+        "label": "商务洽谈",
+        "countText": "92",
+        "rateText": "49.5%",
+        "widthPct": "18.4"
+      },
+      {
+        "stage": "sign",
+        "count": "38",
+        "rate": "41.3",
+        "label": "签约成交",
+        "countText": "38",
+        "rateText": "41.3%",
+        "widthPct": "7.6"
+      },
+      {
+        "stage": "settle",
+        "count": "31",
+        "rate": "81.6",
+        "label": "入驻完成",
+        "countText": "31",
+        "rateText": "81.6%",
+        "widthPct": "6.2"
+      }
+    ]
+  },
+  "monthly": {
+    "present": true,
+    "monthCount": 12,
+    "plotHeight": 196,
+    "padTop": 18,
+    "maxCents": 12000000,
+    "targetCents": 9000000,
+    "targetText": "90,000.00",
+    "targetY1": 67,
+    "targetY2": 67,
+    "targetLineCount": 1,
+    "bars": [
+      {
+        "month": "2025-07",
+        "cents": "7200000",
+        "amountText": "72,000.00",
+        "y": "96.4",
+        "height": "117.6",
+        "x": "107.2",
+        "width": "30.933333333333334",
+        "insideSvg": true
+      },
+      {
+        "month": "2025-08",
+        "cents": "8100000",
+        "amountText": "81,000.00",
+        "y": "81.69999999999999",
+        "height": "132.3",
+        "x": "160.53333333333333",
+        "width": "30.933333333333334",
+        "insideSvg": true
+      },
+      {
+        "month": "2025-09",
+        "cents": "6600000",
+        "amountText": "66,000.00",
+        "y": "106.19999999999999",
+        "height": "107.80000000000001",
+        "x": "213.86666666666667",
+        "width": "30.933333333333334",
+        "insideSvg": true
+      },
+      {
+        "month": "2025-10",
+        "cents": "9450000",
+        "amountText": "94,500.00",
+        "y": "59.650000000000006",
+        "height": "154.35",
+        "x": "267.2",
+        "width": "30.933333333333334",
+        "insideSvg": true
+      },
+      {
+        "month": "2025-11",
+        "cents": "0",
+        "amountText": "0.00",
+        "y": "214",
+        "height": "0",
+        "x": "320.5333333333333",
+        "width": "30.933333333333334",
+        "insideSvg": true
+      },
+      {
+        "month": "2025-12",
+        "cents": "8700000",
+        "amountText": "87,000.00",
+        "y": "71.9",
+        "height": "142.1",
+        "x": "373.8666666666667",
+        "width": "30.933333333333334",
+        "insideSvg": true
+      },
+      {
+        "month": "2026-01",
+        "cents": "10200000",
+        "amountText": "102,000.00",
+        "y": "47.400000000000006",
+        "height": "166.6",
+        "x": "427.2",
+        "width": "30.933333333333334",
+        "insideSvg": true
+      },
+      {
+        "month": "2026-02",
+        "cents": "7800000",
+        "amountText": "78,000.00",
+        "y": "86.6",
+        "height": "127.4",
+        "x": "480.53333333333336",
+        "width": "30.933333333333334",
+        "insideSvg": true
+      },
+      {
+        "month": "2026-03",
+        "cents": "9300000",
+        "amountText": "93,000.00",
+        "y": "62.099999999999994",
+        "height": "151.9",
+        "x": "533.8666666666667",
+        "width": "30.933333333333334",
+        "insideSvg": true
+      },
+      {
+        "month": "2026-04",
+        "cents": "10800000",
+        "amountText": "108,000.00",
+        "y": "37.599999999999994",
+        "height": "176.4",
+        "x": "587.2",
+        "width": "30.933333333333334",
+        "insideSvg": true
+      },
+      {
+        "month": "2026-05",
+        "cents": "8400000",
+        "amountText": "84,000.00",
+        "y": "76.80000000000001",
+        "height": "137.2",
+        "x": "640.5333333333334",
+        "width": "30.933333333333334",
+        "insideSvg": true
+      },
+      {
+        "month": "2026-06",
+        "cents": "12000000",
+        "amountText": "120,000.00",
+        "y": "18",
+        "height": "196",
+        "x": "693.8666666666668",
+        "width": "30.933333333333334",
+        "insideSvg": true
+      }
+    ],
+    "barsInsideSameSvg": true,
+    "targetInsideSameSvg": true
+  },
+  "trend": {
+    "present": true,
+    "monthCount": 12,
+    "polylines": [
+      {
+        "testid": "trend-line-leadToVisit-0",
+        "points": "56,16.458852867830444 118.18181818181819,18.294264339152107 180.36363636363637,22.423940149625935 242.54545454545453,16.458852867830444",
+        "pointCount": "4"
+      },
+      {
+        "testid": "trend-line-leadToVisit-1",
+        "points": "366.9090909090909,21.047381546134687 429.09090909090907,17.83541147132169 491.27272727272725,21.506234413965103",
+        "pointCount": "3"
+      },
+      {
+        "testid": "trend-line-leadToVisit-2",
+        "points": "615.6363636363636,18.294264339152107 677.8181818181818,16.458852867830444 740,16",
+        "pointCount": "3"
+      },
+      {
+        "testid": "trend-line-visitToSign-0",
+        "points": "56,139.89027431421448 118.18181818181819,135.76059850374065 180.36363636363637,141.72568578553617 242.54545454545453,133.92518703241893",
+        "pointCount": "4"
+      },
+      {
+        "testid": "trend-line-visitToSign-1",
+        "points": "366.9090909090909,138.97256857855362 429.09090909090907,135.76059850374065 491.27272727272725,135.76059850374065 553.4545454545455,139.89027431421448 615.6363636363636,132.08977556109727 677.8181818181818,130.713216957606 740,129.33665835411472",
+        "pointCount": "7"
+      }
+    ],
+    "dots": [
+      {
+        "testid": "trend-dot-leadToVisit-2025-07",
+        "month": "2025-07",
+        "value": "40",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-leadToVisit-2025-08",
+        "month": "2025-08",
+        "value": "39.6",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-leadToVisit-2025-09",
+        "month": "2025-09",
+        "value": "38.7",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-leadToVisit-2025-10",
+        "month": "2025-10",
+        "value": "40",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-leadToVisit-2025-11",
+        "month": "2025-11",
+        "value": "none",
+        "empty": "true"
+      },
+      {
+        "testid": "trend-dot-leadToVisit-2025-12",
+        "month": "2025-12",
+        "value": "39",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-leadToVisit-2026-01",
+        "month": "2026-01",
+        "value": "39.7",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-leadToVisit-2026-02",
+        "month": "2026-02",
+        "value": "38.9",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-leadToVisit-2026-03",
+        "month": "2026-03",
+        "value": "none",
+        "empty": "true"
+      },
+      {
+        "testid": "trend-dot-leadToVisit-2026-04",
+        "month": "2026-04",
+        "value": "39.6",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-leadToVisit-2026-05",
+        "month": "2026-05",
+        "value": "40",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-leadToVisit-2026-06",
+        "month": "2026-06",
+        "value": "40.1",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-visitToSign-2025-07",
+        "month": "2025-07",
+        "value": "13.1",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-visitToSign-2025-08",
+        "month": "2025-08",
+        "value": "14",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-visitToSign-2025-09",
+        "month": "2025-09",
+        "value": "12.7",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-visitToSign-2025-10",
+        "month": "2025-10",
+        "value": "14.4",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-visitToSign-2025-11",
+        "month": "2025-11",
+        "value": "none",
+        "empty": "true"
+      },
+      {
+        "testid": "trend-dot-visitToSign-2025-12",
+        "month": "2025-12",
+        "value": "13.3",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-visitToSign-2026-01",
+        "month": "2026-01",
+        "value": "14",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-visitToSign-2026-02",
+        "month": "2026-02",
+        "value": "14",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-visitToSign-2026-03",
+        "month": "2026-03",
+        "value": "13.1",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-visitToSign-2026-04",
+        "month": "2026-04",
+        "value": "14.8",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-visitToSign-2026-05",
+        "month": "2026-05",
+        "value": "15.1",
+        "empty": "false"
+      },
+      {
+        "testid": "trend-dot-visitToSign-2026-06",
+        "month": "2026-06",
+        "value": "15.4",
+        "empty": "false"
+      }
+    ],
+    "emptyNote": "该月无样本（断点）：2025-11、2026-03",
+    "legend": [
+      "线索 → 到访",
+      "到访 → 签约"
+    ]
+  },
+  "consoleErrors": []
+}

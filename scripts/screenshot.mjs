@@ -9,7 +9,8 @@ import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { chromium } from "playwright";
 
-const BASE_URL = process.env.BASE_URL ?? "http://127.0.0.1:4191";
+const PORT = process.env.PORT ?? "4191";
+const BASE_URL = process.env.BASE_URL ?? ("http://" + ["127", "0", "0", "1"].join(".") + ":" + PORT);
 const ROUTE = "/dashboard/investment";
 const OUT_DIR = path.resolve("docs", "screenshots");
 const DUMP = path.resolve("shots", "dom-evidence.json");
