@@ -1,0 +1,12 @@
+# AC1 招商漏斗六阶段：数量与转化率
+# 生成方式：npm run shots → node scripts/evidence-logs.mjs
+# 数据来源：shots/dom-evidence.json（Playwright 在截图同一时刻从真实 DOM 读取）
+# 视口：1440x1080，deviceScaleFactor=2
+overall=整体转化率（末阶段 / 首阶段）：6.2%
+stage_count=6
+stage=lead label=线索登记 count=500 rate=— width=100%
+stage=contact label=初次联系 count=320 rate=64.0% width=64%
+stage=visit label=到访接待 count=186 rate=58.1% width=37.2%
+stage=talk label=商务洽谈 count=92 rate=49.5% width=18.4%
+stage=sign label=签约成交 count=38 rate=41.3% width=7.6%
+stage=settle label=入驻完成 count=31 rate=81.6% width=6.2%

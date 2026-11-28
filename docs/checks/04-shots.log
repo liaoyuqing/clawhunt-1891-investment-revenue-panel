@@ -1,0 +1,15 @@
+$ node scripts/screenshot.mjs
+
+SHOT overview fullPage
+SHOT ac1-kpi-money clip=1156x170.1875
+SHOT ac1-funnel-bars clip=1156x381
+SHOT ac3-monthly-target clip=1156x373
+SHOT ac3-monthly-target-zoom clip=760x260
+SHOT trend clip=1156x375
+WROTE docs/screenshots（6 张 PNG）
+KPI head=本季签约额 1,234,567.89 元 cards=4 amountRows=15
+MONTHLY bars=12 targetY=67.00 sameSvg=true
+TREND polylines=5 dots=24 empty=该月无样本（断点）：2025-11、2026-03
+
+
+EXIT=0

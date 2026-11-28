@@ -1,0 +1,13 @@
+CHECK exists overview.png bytes=291843 -> PASS
+CHECK exists ac1-kpi-money.png bytes=39149 -> PASS
+CHECK exists ac1-funnel-bars.png bytes=138891 -> PASS
+CHECK exists ac3-monthly-target.png bytes=44029 -> PASS
+CHECK exists ac3-monthly-target-zoom.png bytes=21424 -> PASS
+CHECK exists trend.png bytes=59071 -> PASS
+CHECK amount 1,234,567.89 in dom-evidence -> PASS
+CHECK amount 1,098,362.90 in dom-evidence -> PASS
+CHECK amount 72,000.00 in dom-evidence -> PASS
+CHECK amount 120,000.00 in dom-evidence -> PASS
+CHECK amount 90,000.00 in dom-evidence -> PASS
+INDEX_WRITTEN rows=6
+SHOTS_INDEX=PASS

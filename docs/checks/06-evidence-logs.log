@@ -1,0 +1,9 @@
+$ node scripts/evidence-logs.mjs
+
+WROTE docs/checks/ac1-money.log rows=7
+WROTE docs/checks/ac1-funnel.log rows=6
+WROTE docs/checks/ac3-axis.log rows=12
+WROTE docs/checks/trend.log rows=5
+
+
+EXIT=0

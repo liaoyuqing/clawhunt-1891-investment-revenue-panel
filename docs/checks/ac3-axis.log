@@ -1,0 +1,29 @@
+# AC3 月度签约额柱与目标线：同一坐标系
+# 生成方式：npm run shots → node scripts/evidence-logs.mjs
+# 数据来源：shots/dom-evidence.json（Playwright 在截图同一时刻从真实 DOM 读取）
+# 视口：1440x1080，deviceScaleFactor=2
+bars                  = 12
+plot_height           = 196
+pad_top               = 18
+max_cents             = 12000000
+target_cents          = 9000000
+target_text           = 90,000.00
+target_y              = 67.00
+target_y_from_same_scale= 67.00
+target_line_count     = 1
+same_svg              = true
+zoom_file             = docs/screenshots/ac3-monthly-target-zoom.png
+zoom_bytes            = 21424
+
+bar=2025-07 cents=7200000 y=96.40 y_from_same_scale=96.40
+bar=2025-08 cents=8100000 y=81.70 y_from_same_scale=81.70
+bar=2025-09 cents=6600000 y=106.20 y_from_same_scale=106.20
+bar=2025-10 cents=9450000 y=59.65 y_from_same_scale=59.65
+bar=2025-11 cents=0 y=214.00 y_from_same_scale=214.00
+bar=2025-12 cents=8700000 y=71.90 y_from_same_scale=71.90
+bar=2026-01 cents=10200000 y=47.40 y_from_same_scale=47.40
+bar=2026-02 cents=7800000 y=86.60 y_from_same_scale=86.60
+bar=2026-03 cents=9300000 y=62.10 y_from_same_scale=62.10
+bar=2026-04 cents=10800000 y=37.60 y_from_same_scale=37.60
+bar=2026-05 cents=8400000 y=76.80 y_from_same_scale=76.80
+bar=2026-06 cents=12000000 y=18.00 y_from_same_scale=18.00

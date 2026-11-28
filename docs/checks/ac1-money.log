@@ -1,0 +1,11 @@
+# AC1 金额格式化：整数分 → 带千分位的元（两位小数）
+# 生成方式：npm run shots → node scripts/evidence-logs.mjs
+# 数据来源：shots/dom-evidence.json（Playwright 在截图同一时刻从真实 DOM 读取）
+# 视口：1440x1080，deviceScaleFactor=2
+card=签约数 raw=38 shown=38 单位=家
+card=签约额 raw=- shown=1,234,567.89 单位=元
+card=平均签约周期 raw=26.4 shown=26.4 单位=天
+card=季度目标完成度 raw=- shown=112.4% 单位=
+amount node=panel-head-amount raw=123456789 shown=1,234,567.89
+amount node=kpi-signed-amount raw=123456789 shown=1,234,567.89
+amount node=completion-target raw=109836290 shown=1,098,362.90
